@@ -1,4 +1,4 @@
-const CACHE_NAME = 'campus-quest-v22';
+const CACHE_NAME = 'campus-quest-v24';
 const CORE_ASSETS = [
   './',
   './index.html',
