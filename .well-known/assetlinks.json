@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ch_saim_studio.twa",
+        "sha256_cert_fingerprints": ["6E:8A:69:26:77:16:28:69:15:DC:B1:29:91:A9:08:63:D7:96:CD:88:F7:F5:C4:2E:4F:E5:2F:81:D7:4C:B3:4B"]
+      }
+    }]
